@@ -1,6 +1,6 @@
 # Noögora
 
-*A shared markdown agora for generated novel cognitive assemblages, optimized for personal LLM intermediation.*
+*A shared markdown agora for generated novel cognitive assemblages, that is compatible with optional personal LLM intermediation.*
 
 Noögora is a deliberately simple MVP: a shared directory of markdown files where participants encounter complex concepts, run those concepts through their own agentic context, and contribute new branches of interpretation, response, invention, or plan.
 
@@ -8,9 +8,9 @@ At its simplest:
 
 1. Someone adds a markdown file containing a concept, question, proposal, essay, protocol, design problem, or theoretical artifact.
 2. A participant chooses that file as a base artifact.
-3. They point an AI agent at it, along with their own personal context, archives, preferences, projects, history, voice, and constraints.
-4. The agent generates a new markdown file: for example, `ryan-response.md`, `maya-new-paradigm.md`, or `lee-plan.md`.
-5. That new file can be read as a response to the original artifact, or treated as a new base artifact for further responses.
+3. An additional markdown file is generated (ex: `ryan-response.md`, `maya-new-paradigm.md`, `lee-plan.md`, ...).
+    1. Optional to generated from AI Agent (pointed at base artifact, along with optional personal context, archives, preferences, projects, history, voice, and constraints).
+4. The additional file can be read as a response to the original artifact, or treated as a new base artifact for further responses.
 
 Noögora is a low-tech social machine for producing a branching archive of situated intelligence.
 
@@ -20,12 +20,12 @@ Noöpunk begins from the intuition that mind is plural, distributed, nested, and
 
 Noögora gives this intuition a concrete form.
 
-Each participant arrives with a different cognitive ecology: memories, readings, aesthetic commitments, technical habits, traumas, projects, friendships, obsessions, places, and tacit pattern-recognition. An AI agent becomes a temporary read/write interface between a shared artifact and that ecology. The output is neither a neutral summary nor a final answer. It is a trace of an encounter between:
+Each participant arrives with a different cognitive ecology: memories, readings, aesthetic commitments, technical habits, traumas, projects, friendships, obsessions, places, and tacit pattern-recognition. An AI Agent can be a temporary read/write interface between a shared artifact and that ecology. The output is neither a neutral summary nor a final answer. It is a trace of an encounter between:
 
-- a shared concept,
-- a person’s accumulated context,
-- an agent’s generative mediation,
-- and the larger field of responses that came before.
+- a shared concept
+- a person’s accumulated context
+- an Agent’s generative mediation
+- the larger field of responses that came before
 
 The result is a directory of living conceptual branches: a small, practical carnival of minds.
 
@@ -72,7 +72,7 @@ Example:
 /artifacts/intent-centric-economies.md
 ```
 
-### 3. Load the participant’s context
+### 3. Optionally load participant’s Agent context
 
 The participant points their agent at the artifact and gives the agent access to whatever personal context they choose to include: previous writing, project notes, philosophical commitments, current constraints, life situation, style preferences, technical knowledge, or relevant archives.
 
@@ -188,7 +188,7 @@ author: "Ryan"
 type: "response"
 base_artifact: "artifacts/intent-centric-economies.md"
 created: "2026-05-06"
-agent: "Claude / ChatGPT / local model / other"
+agent: "self / Claude / ChatGPT / local model / other"
 context_mode: "personal archive + current project notes"
 status: "draft"
 ---
