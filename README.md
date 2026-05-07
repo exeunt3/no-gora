@@ -1,6 +1,6 @@
 # Noögora
 
-*A shared markdown agora for agent-mediated thought, plural cognition, and noöpunk practice.*
+*A shared markdown agora for generated novel cognitive assemblages, optimized for personal LLM intermediation.*
 
 Noögora is a deliberately simple MVP: a shared directory of markdown files where participants encounter complex concepts, run those concepts through their own agentic context, and contribute new branches of interpretation, response, invention, or plan.
 
